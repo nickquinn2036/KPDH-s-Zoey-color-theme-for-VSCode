@@ -10,7 +10,7 @@ Initially intended to be used alongside Unthrottled's [Doki Theme](https://doki-
 
 ## 🎨 Color Palette
 
-| Name | Hex | Name / Role |
+| Name | Hex | Usage |
 | :--- | :--- | :--- |
 | **Violent Violet** | `#141147` | Deepest midnight indigo (Sidebars, panels & inactive tabs) |
 | **Jacarta / Midnight Blue** | `#1D1962` | Primary dark royal-navy editor & active tab background |
@@ -32,6 +32,10 @@ Since this is a lightweight, standalone theme, you can install it directly by pl
    - **Windows:** `%USERPROFILE%\.vscode\extensions\ZoeyTheme`
 3. **Restart VS Code** (or run `Developer: Reload Window` from the Command Palette via `Ctrl+Shift+P`).
 4. Open the Color Theme picker (`Ctrl+K Ctrl+T`) and select **Zoey Theme**.
+
+## 👀 Preview (As Intended)
+
+![Zoey Theme Preview](./preview/ZoeyThemePreview.png)
 
 ## 🎁 More Themes
 

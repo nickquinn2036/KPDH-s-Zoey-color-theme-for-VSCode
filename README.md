@@ -3,13 +3,13 @@ A custom dark UI color theme for Visual Studio Code inspired by **Zoey** from *K
 Initially intended to be used alongside Unthrottled's [Doki Theme](https://doki-theme.unthrottled.io/).
 
 ## ✨ Features
-- **Custom Alpha Blending:** Built with `80%` opacity (`cc`) UI layers specifically tuned for [Doki Theme](https://github.com) wallpapers without washing out your code.
+- **Custom Alpha Blending:** Built with `80%` opacity (`cc`) UI layers specifically tuned for [Doki Theme](https://github.com/doki-theme) wallpapers without washing out your code.
 - **Zero Dependencies:** Works completely standalone in VS Code—no third-party theme engines or extra extensions required.
 - **Balanced Syntax Contrast:** Pairs cool sky-blue keywords and muted steel-teal comments with warm goldenrod highlights for effortless readability.
 
 ## 🎨 Color Palette
 
-| Swatch | Name | Hex | Inspiration / Role |
+| Swatch | Name | Hex |
 | :--- | :--- | :--- | :--- |
 | **Violent Violet** | `#141147` | Deepest midnight indigo (Secondary / Sidebars) |
 | **Jacarta / Midnight Blue** | `#1D1962` | Primary dark royal-navy workspace background |

@@ -9,8 +9,8 @@ Initially intended to be used alongside Unthrottled's [Doki Theme](https://doki-
 
 ## 🎨 Color Palette
 
-| Swatch | Name | Hex |
-| :--- | :--- | :--- | :--- |
+| Name | Hex | Inspiration / Role |
+| :--- | :--- | :--- |
 | **Violent Violet** | `#141147` | Deepest midnight indigo (Secondary / Sidebars) |
 | **Jacarta / Midnight Blue** | `#1D1962` | Primary dark royal-navy workspace background |
 | **Blackcurrant** | `#320C3F` | Deep plum-violet panels & active selection layers |
@@ -18,7 +18,8 @@ Initially intended to be used alongside Unthrottled's [Doki Theme](https://doki-
 | **Malibu** | `#7ADFFF` | Bright spirit-energy sky blue for keywords & links |
 | **Heliotrope** | `#E477F8` | Electric magenta-pink status bars & energetic accents |
 | **Galliano / Goldenrod** | `#DC9E26` | Warm metallic gold for functions, warnings & highlights |
- **White** | `#FFFFFF` | Crisp pure white for primary foreground text |
+| **White** | `#FFFFFF` | Crisp pure white for primary foreground text |
+
 
 ## 📦 Installation
 

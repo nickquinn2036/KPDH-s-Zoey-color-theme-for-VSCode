@@ -11,25 +11,25 @@ Initially intended to be used alongside Unthrottled's [Doki Theme](https://doki-
 
 | Swatch | Name | Hex | Inspiration / Role |
 | :--- | :--- | :--- | :--- |
-| ![#141147](https://placehold.co) | **Violent Violet** | `#141147` | Deepest midnight indigo (Secondary / Sidebars) |
-| ![#1D1962](https://placehold.co) | **Jacarta / Midnight Blue** | `#1D1962` | Primary dark royal-navy workspace background |
-| ![#320C3F](https://placehold.co) | **Blackcurrant** | `#320C3F` | Deep plum-violet panels & active selection layers |
-| ![#5692A9](https://placehold.co) | **Steel Blue** | `#5692A9` | Muted slate-teal for comments & secondary syntax |
-| ![#7ADFFF](https://placehold.co) | **Malibu** | `#7ADFFF` | Bright spirit-energy sky blue for keywords & links |
-| ![#E477F8](https://placehold.co) | **Heliotrope** | `#E477F8` | Electric magenta-pink status bars & energetic accents |
-| ![#DC9E26](https://placehold.co) | **Galliano / Goldenrod** | `#DC9E26` | Warm metallic gold for functions, warnings & highlights |
-| ![#FFFFFF](https://placehold.co) | **White** | `#FFFFFF` | Crisp pure white for primary foreground text |
+| **Violent Violet** | `#141147` | Deepest midnight indigo (Secondary / Sidebars) |
+| **Jacarta / Midnight Blue** | `#1D1962` | Primary dark royal-navy workspace background |
+| **Blackcurrant** | `#320C3F` | Deep plum-violet panels & active selection layers |
+| **Steel Blue** | `#5692A9` | Muted slate-teal for comments & secondary syntax |
+| **Malibu** | `#7ADFFF` | Bright spirit-energy sky blue for keywords & links |
+| **Heliotrope** | `#E477F8` | Electric magenta-pink status bars & energetic accents |
+| **Galliano / Goldenrod** | `#DC9E26` | Warm metallic gold for functions, warnings & highlights |
+ **White** | `#FFFFFF` | Crisp pure white for primary foreground text |
 
 ## 📦 Installation
 
 Since this is a lightweight, standalone theme, you can install it directly by placing the folder into your VS Code extensions directory:
 
-1. **Download or clone** this repository:
-   ```bash
-   git clone https://github.com
-   ```
+1. **Download or clone** this repository.
+
 2. **Copy or move** the folder into your VS Code extensions directory:
    - **Linux / macOS:** `~/.vscode/extensions/ZoeyTheme`
    - **Windows:** `%USERPROFILE%\.vscode\extensions\ZoeyTheme`
+
 3. **Restart VS Code** (or run `Developer: Reload Window` from the Command Palette via `Ctrl+Shift+P`).
+
 4. Open the Color Theme picker (`Ctrl+K Ctrl+T`) and select **Zoey Theme**.
